@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    
+<head>
+        <title>2D Game</title>
+        <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="body" onkeyup="keyCheck(event);">
+    <div class="background" id="background">
+        <div class="score" id="score">000</div>
+        <img src="Run (1).png" class="player" id="player"/>
+        
+        
+        <div class="endscore" id="endscore">
+
+           <div>Game Over</div>
+           <div>Your Score</div>
+           <div id="end" class="end">0</div>
+
+            <button class="btn" onclick="reload();">Try Again</button>
+        </div>
+
+        
+           
+    </div>
+    <div class="start" id="start">
+       
+        <button class="btn1">START</button>
+        <div class="intro">
+        <div >Press "Enter Key" to Start</div>
+        <div >Press "Space Key" to Jump</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html> 
